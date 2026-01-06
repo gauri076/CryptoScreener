@@ -22,7 +22,7 @@ const Navbar = () => {
         setCurrency({name: "inr", symbol: "₹"});
         break;
       }
-       dafault: {
+      default: {
         setCurrency({name: "usd", symbol: "$"});
         break;
       }

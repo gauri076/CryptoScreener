@@ -3,6 +3,7 @@ import Navbar from './Components/Navbar/Navbar'
 import {Routes, Route} from 'react-router-dom'
 import Home from './Pages/Home/Home'
 import Coin from './Pages/Coin/Coin'
+import Footer from './Components/Navbar/Footer/Footer'
 
 
 const App = () => {
@@ -15,6 +16,7 @@ const App = () => {
           <Route path='/coin/:coinId' element={<Coin/>}/>
         </Route>
       </Routes>
+      <Footer/>
     </div>
   )
 }
